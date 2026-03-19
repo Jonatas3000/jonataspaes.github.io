@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #121212;
+    color: white;
+}
+
+/* MENU */
+nav {
+    background: #1f1f1f;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+}
+
+/* SEÇÕES */
+section {
+    padding: 100px 20px;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #00ffcc;
+}
+
+/* FORMULÁRIO */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background: #00ffcc;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
